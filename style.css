@@ -15,7 +15,7 @@ a{color:inherit}:focus-visible{outline:4px solid var(--ink);outline-offset:3px}m
 .band{padding:clamp(18px,3vw,40px) max(16px,calc((100vw - 1000px)/2))}
 header{position:sticky;top:0;z-index:5;background:var(--cream);display:flex;align-items:center;gap:4px;padding:4px max(14px,calc((100vw - 1000px)/2))}
 header .logo{margin-right:auto;padding:6px 0}header .logo img{height:28px;width:auto}
-header a:not(.logo){min-height:46px;display:grid;align-content:center;text-align:center;padding:0 9px;font:400 18px/1.1 Jua,sans-serif;text-decoration:none;white-space:nowrap}header small{font-size:13px;margin-top:1px}
+header nav a{min-height:46px;display:grid;align-content:center;text-align:center;padding:0 9px;font:400 18px/1.1 Jua,sans-serif;text-decoration:none;white-space:nowrap}header small{font-size:13px;margin-top:1px}
 .btn{display:inline-grid;align-content:center;min-height:52px;padding:9px 22px 6px;color:var(--ink);font:400 18px/1.1 Jua,sans-serif;text-decoration:none;text-align:center}
 .btn small{margin-top:1px;font-size:13px}.btn.go{color:#fff}.btn:hover{transform:translate(-1px,-2px)}
 .row{display:flex;flex-wrap:wrap;gap:10px}
@@ -106,15 +106,15 @@ details{padding-bottom:16px}
 #reader{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#F6DABA;color:var(--ink);overflow:hidden}
 #reader[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}#reader .legal{padding:1px 12px 4px;text-align:center;font-size:12px;line-height:1.2}#reader .legal small{display:inline;font-size:12px;margin-left:6px}#reader>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 10px}
 #reader iframe{width:100%;height:100%;border:0;display:block}#reader .btn{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:2px 12px 0;font-size:16px;white-space:nowrap;cursor:pointer}#reader .btn small{margin:0;font-size:13px}#reader>div b{font-size:16px}
-@media(max-width:430px){header{gap:0}header .logo img{height:23px}header a:not(.logo){font-size:17px;padding:0 7px}}
-@media(max-width:350px){header .logo img{height:19px}header a:not(.logo){font-size:15px;padding:0 5px}header small{font-size:12px}}
 /* menu: capitals, medium weight; the Korean underneath stays thin */
-header a:not(.logo){text-transform:uppercase;letter-spacing:.02em;-webkit-text-stroke:.35px currentColor}header a small{-webkit-text-stroke:0;letter-spacing:0;text-transform:none}
-@media(max-width:430px){header a:not(.logo){font-size:16px;padding:0 7px}}@media(max-width:350px){header a:not(.logo){font-size:14px;padding:0 5px}}
-@media(min-width:351px) and (max-width:385px){header .logo img{height:21px}header a:not(.logo){font-size:15px;padding:0 6px}}
+header nav a{text-transform:uppercase;letter-spacing:.02em;-webkit-text-stroke:.35px currentColor}header a small{-webkit-text-stroke:0;letter-spacing:0;text-transform:none}
 /* one rule everywhere: English a little bolder, Korean underneath thin */
 p{font-weight:570}
 .btn,.tags button,b{-webkit-text-stroke:.35px currentColor}
 small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader small{font-family:'IBM Plex Sans KR',sans-serif;font-weight:400;-webkit-text-stroke:0}
 .aside{-webkit-text-stroke:.35px currentColor}
 #reader>div b{flex:1;text-align:center;order:1}#reader .watch{order:0}#reader .x{order:2}#reader .watch[hidden]+b{text-align:left}
+/* top links: small drawings, no words; on phones logo + links scroll away and the menu line stays */
+header nav,.go{display:flex;align-items:center}header nav{gap:4px}.go{gap:2px;margin-left:10px}.go a{width:44px;height:44px;display:grid;place-items:center}.go img{width:31px;height:31px;display:block}
+@media(max-width:759px){header{flex-wrap:wrap;gap:0;top:-42px;padding-block:2px 5px}header .logo{padding:0;height:44px;display:flex;align-items:center}.go{margin:0 -6px 0 0}header nav{order:3;width:100%;justify-content:space-between}header nav a{min-height:42px;padding:0 8px}}
+@media(prefers-reduced-motion:no-preference){.go img{transition:transform .15s}.go a:hover img{transform:rotate(-6deg) scale(1.08)}}
