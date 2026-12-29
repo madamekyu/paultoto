@@ -4,21 +4,21 @@
 <style>@font-face{font-family:Jua;src:url(jua.woff2)}
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#F6DABA;color:#0b0b0b;color-scheme:light;font:400 18px/1.1 Jua,sans-serif}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
-.ctl{position:fixed;left:0;right:0;bottom:0;padding:0 16px 18px;display:grid;gap:12px;justify-items:center;pointer-events:none}.ctl>*{pointer-events:auto}
-.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;width:min(420px,100%)}
-button{font:400 21px/1.1 Jua,sans-serif;color:#0b0b0b;background:#fff;border:3.5px solid #0b0b0b;border-radius:15px 11px 17px 10px/11px 16px 10px 15px;min-height:62px;cursor:pointer}button small{display:block;font-size:15px;margin-top:2px}
-#next{background:#D63C25;color:#fff}button:disabled{opacity:.35}button:focus-visible{outline:4px solid #fff;outline-offset:2px}
-#dots{display:flex;gap:8px;pointer-events:none}#dots i{width:9px;height:9px;border-radius:50%;border:2px solid #0b0b0b}#dots .on{background:#0b0b0b}
-#hint{position:fixed;top:14px;left:0;right:0;text-align:center;font-size:16px;pointer-events:none;opacity:.8}
+.ctl{position:fixed;left:0;right:0;bottom:0;margin:auto;width:min(460px,100%);padding:0 10px calc(4px + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;pointer-events:none}.ctl button{pointer-events:auto}
+button{font:400 17px/1 Jua,sans-serif;color:#0b0b0b;background:#fff;border:3px solid #0b0b0b;border-radius:13px 10px 14px 9px/10px 13px 9px 12px;height:44px;padding:0 12px;white-space:nowrap;cursor:pointer;touch-action:manipulation}button small{font-size:14px;margin-left:6px}
+#next{background:#D63C25;color:#fff;min-width:118px}button:disabled{opacity:.35}button:focus-visible{outline:3px solid #fff;outline-offset:1px}
+#dots{display:flex;justify-self:center;gap:4px;padding:6px 7px;border-radius:12px;background:#F6DABA}#dots i{width:8px;height:8px;flex:none;border-radius:50%;border:1.5px solid #0b0b0b}#dots .on{background:#0b0b0b}
+@media(max-width:379px){#dots{gap:2px;padding:6px 3px}.ctl{gap:5px}button{padding:0 10px}}@media(max-width:345px){#dots{visibility:hidden}}
+#hint{position:fixed;top:0;left:0;right:0;padding:6px 8px 4px;text-align:center;font-size:15px;line-height:1.25;pointer-events:none;transition:opacity .3s}#hint.off{opacity:0}
 #load{position:fixed;inset:0;display:grid;place-content:center;gap:14px;text-align:center;background:#F6DABA;font-size:22px}#load b{display:block;width:220px;height:14px;border:3px solid #0b0b0b;border-radius:9px;overflow:hidden}#bar{display:block;height:100%;width:0;background:#D63C25}.ready #load,.flat #load{display:none}
 #fall{display:none}.flat #c,.flat .ctl,.flat #hint{display:none}.flat,.flat body{overflow:auto}.flat #fall{display:block;height:100%;overflow:auto}.flat #fall img{display:block;width:min(100%,640px);margin:auto}
 </style></head><body>
 <canvas id="c" aria-label="A pop-up cookbook in 3D. Two dogs, Paul and Toto, make tomato pasta."></canvas>
-<div id="hint">Drag to turn the book. 손가락으로 돌려 보세요.</div>
-<div class="ctl"><div id="dots"></div><div class="row"><button id="prev">Back<small>이전</small></button><button id="next"><span>Open</span><small>펼치기</small></button></div></div>
+<div id="hint">Drag to turn. Pinch to zoom.<br>돌려 보고, 두 손가락으로 키워 보세요.</div>
+<div class="ctl" id="ctl"><button id="prev">Back<small>이전</small></button><div id="dots"></div><button id="next"><span>Open</span><small>펼치기</small></button></div>
 <div id="load"><span>Mom, one moment.<br>엄마, 잠깐만요.</span><b><i id="bar"></i></b></div>
 <div id="fall"></div>
 <script>addEventListener('error',e=>{if(!document.body.classList.contains('ready')){document.body.classList.add('flat');const f=document.getElementById('fall');if(!f.innerHTML)for(let i=0;i<10;i++)f.innerHTML+='<img src="still/'+i+'.jpg" alt="Page '+i+'">'}},true)</script>
 <script>/* the page can pause the book while its film plays */{let hold=0,q;const r=requestAnimationFrame.bind(window);window.requestAnimationFrame=f=>hold?(q=f,0):r(f);addEventListener('message',e=>{if(e.origin!==location.origin)return;if(e.data==='hold')hold=1;if(e.data==='go'&&hold){hold=0;if(q){const f=q;q=0;r(f)}}})}</script>
 <script>addEventListener('keydown',e=>{if(e.key==='Escape'&&parent!==self)parent.postMessage('close-book',location.origin)})</script>
-<script src="book.min.js"></script></body></html>
+<script src="book.min.js?fefe6324"></script></body></html>
