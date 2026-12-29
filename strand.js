@@ -27,7 +27,7 @@ function draw(){
  if(!$('#v-home').hidden){
   const K=box($('.kitchen')),u=K.w/1000,k=(x,y)=>[K.l+x*u,K.t+y*u],N=box($('.new .play')),C=[...page.querySelectorAll('.three .play')].map(box),G=box($('.btn.go')),P=box($('#paul img')),T=box($('#toto img')),Y=[...page.querySelectorAll('footer .btn')].map(box);
   const z=k(0,560)[1],gap=N.t-z;
-  o+=noodle([k(474,270),k(462,238),k(436,240),k(430,275),k(428,318),k(404,334),k(368,338),k(352,372),k(362,430),k(346,490),k(352,540),[K.l+332*u,z+gap*.26],[(K.l+332*u+N.x)/2,z+gap*.44],[N.x+6,z+gap*.6],[N.x,N.t-5]],1,13*u);
+  o+=noodle([k(478,305),k(467,278),k(445,279),k(440,309),k(438,346),k(417,360),k(386,364),k(373,393),k(381,443),k(346,490),k(352,540),[K.l+332*u,z+gap*.26],[(K.l+332*u+N.x)/2,z+gap*.44],[N.x+6,z+gap*.6],[N.x,N.t-5]],1,11.5*u);
   if(C[0].t>N.b-20){const g=C[0].t-N.b;o+=noodle([[N.x+46,N.b-24],[N.x+42,N.b+g*.16],[C[0].x+16,N.b+g*.3],[C[0].x+1,N.b+g*.52],[C[0].x,C[0].t-4]],1)}
   else o+=noodle([[N.x,N.b-24],[N.x+20,N.b+22],[N.x+130,N.b+30],[C[0].l-46,N.b+4],[C[0].l-34,C[0].y+34],[C[0].l-5,C[0].y+22]],1);
   const [a,b,c]=C,R=Math.min(c.r+26,w-10);

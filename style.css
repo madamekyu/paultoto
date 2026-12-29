@@ -22,7 +22,7 @@ header a:not(.logo){min-height:46px;display:grid;align-content:center;text-align
 .hero{background:var(--lilac);text-align:center;overflow-x:clip;padding-bottom:50px}
 .hero h1{padding:clamp(14px,2vw,24px) 14px 12px;color:var(--red);text-shadow:0.085em 0.000em 0 var(--cream),0.082em 0.022em 0 var(--cream),0.074em 0.042em 0 var(--cream),0.060em 0.060em 0 var(--cream),0.043em 0.074em 0 var(--cream),0.022em 0.082em 0 var(--cream),0.000em 0.085em 0 var(--cream),-0.022em 0.082em 0 var(--cream),-0.042em 0.074em 0 var(--cream),-0.060em 0.060em 0 var(--cream),-0.074em 0.042em 0 var(--cream),-0.082em 0.022em 0 var(--cream),-0.085em 0.000em 0 var(--cream),-0.082em -0.022em 0 var(--cream),-0.074em -0.042em 0 var(--cream),-0.060em -0.060em 0 var(--cream),-0.043em -0.074em 0 var(--cream),-0.022em -0.082em 0 var(--cream),-0.000em -0.085em 0 var(--cream),0.022em -0.082em 0 var(--cream),0.043em -0.074em 0 var(--cream),0.060em -0.060em 0 var(--cream),0.074em -0.043em 0 var(--cream),0.082em -0.022em 0 var(--cream);position:relative;z-index:1}
 .hero h1 small{color:var(--ink);text-shadow:none}
-.kitchen{position:relative;width:min(820px,100vw);aspect-ratio:1000/560;margin:auto;clip-path:inset(-160px -100vw -52px)}.kitchen>img{position:absolute;max-width:none}.kitchen .room{left:-100%;top:-25%;width:300%;height:auto}.kitchen .p{left:9.2%;top:36.8%;width:21.1%}.kitchen .t{left:66.4%;top:36.8%;width:27.4%}
+.kitchen{position:relative;width:min(820px,100vw);aspect-ratio:1000/560;margin:auto;clip-path:inset(-200px -100vw -52px)}.kitchen>img{position:absolute;max-width:none}.kitchen .room{left:-100%;top:-32.143%;width:300%;height:auto}.kitchen .p{left:9.2%;top:36.8%;width:21.1%}.kitchen .t{left:66.4%;top:36.8%;width:27.4%}
 .play{position:relative;display:block}
 .play img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;border-radius:20px}
 .play::before{content:"";position:absolute;inset:-3px;z-index:1}
@@ -119,13 +119,14 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 .aside{-webkit-text-stroke:.35px currentColor}
 #reader>div b{flex:1;text-align:center;order:1}#reader .watch{order:0}#reader .x{order:2}#reader .watch[hidden]+b{text-align:left}
 /* jars on the shelves beside the hood are the YouTube, Instagram and DM buttons; the fourth is Toto's. --u = one drawing unit */
-.kitchen{--u:min(.82px,.1vw);margin-top:calc(var(--u)*112)}
-.jar{position:absolute;top:calc(var(--u)*-107);width:calc(var(--u)*184);height:calc(var(--u)*252);padding:0;border:0;background:none;color:var(--ink);text-decoration:none;cursor:pointer;transform-origin:48% 98%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.j-youtube{left:1.2%}.j-instagram{left:19.6%}.j-dm{left:62.6%}.j-toto{left:81%}
+.kitchen{--u:min(.82px,.1vw);margin-top:calc(var(--u)*146)}
+.jar{position:absolute;top:calc(var(--u)*-141);width:calc(var(--u)*184);height:calc(var(--u)*252);padding:0;border:0;background:none;color:var(--ink);text-decoration:none;cursor:pointer;transform-origin:48% 98%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.j-youtube{left:2.2%}.j-instagram{left:23.4%}.j-dm{left:59%}.j-toto{left:80.2%}
 .jar img{position:absolute;inset:0;width:100%;height:100%}.jar .lid{inset:auto;left:calc(var(--u)*24);top:calc(var(--u)*1);width:calc(var(--u)*128);height:calc(var(--u)*48);z-index:1;transform-origin:8% 90%;transition:transform .2s cubic-bezier(.3,1.7,.6,1)}
-.jar span{position:absolute;left:0;width:calc(var(--u)*176);bottom:calc(var(--u)*28);display:block;text-align:center;white-space:nowrap}
+.jar span{position:absolute;left:0;width:calc(var(--u)*176);bottom:calc(var(--u)*21);display:block;text-align:center;white-space:nowrap}
 .jar b,.jar small{display:block;margin:0}.jar b{font:400 max(calc(var(--u)*36),12.5px)/1 Jua,sans-serif;-webkit-text-stroke:.35px}.jar small{font-size:max(calc(var(--u)*26),11px);line-height:1.1}
-.j-toto .lid{transform:rotate(-9deg)}.jar.open .lid{transform:translateY(-22%) rotate(-20deg)}.j-toto .now{visibility:hidden}.j-toto.open .now{visibility:visible}.j-toto.open .was{visibility:hidden}.j-toto .now b{font-size:max(calc(var(--u)*33),11.5px)}.j-toto .now small{font-size:max(calc(var(--u)*25),10px)}
+.j-toto span{bottom:calc(var(--u)*28)}.j-toto .lid{transform:rotate(-9deg)}.jar.open .lid{transform:translateY(-22%) rotate(-20deg)}.j-toto .now{visibility:hidden}.j-toto.open .now{visibility:visible}.j-toto.open .was{visibility:hidden}.j-toto .now b{font-size:max(calc(var(--u)*33),11.5px)}.j-toto .now small{font-size:max(calc(var(--u)*25),10px)}
 @media(hover:hover){.jar:hover .lid{transform:translateY(-14%) rotate(-12deg)}}
 @media(prefers-reduced-motion:no-preference){.jar.open{animation:wob .45s ease-in-out}.jar:not(.j-toto):not(.open) .lid{animation:pop .5s 1s ease-in-out}.j-instagram:not(.open) .lid{animation-delay:1.18s!important}.j-dm:not(.open) .lid{animation-delay:1.36s!important}@keyframes pop{45%{transform:translateY(-24%) rotate(-14deg)}}@keyframes wob{25%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}}
 @media(prefers-reduced-motion:reduce){.jar .lid{transition:none}}
+@media(max-width:350px){.jar:not(.j-toto) span{bottom:calc(var(--u)*25)}.jar b{font-size:12px}.jar small{line-height:1}}
