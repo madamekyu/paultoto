@@ -129,6 +129,6 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 @media(hover:hover){.jar:hover .lid{transform:translateY(-14%) rotate(-12deg)}}
 @media(prefers-reduced-motion:no-preference){.jar.open{animation:wob .45s ease-in-out}.jar:not(.j-toto):not(.open) .lid{animation:pop .5s 1s ease-in-out}.j-instagram:not(.open) .lid{animation-delay:1.18s!important}.j-dm:not(.open) .lid{animation-delay:1.36s!important}@keyframes pop{45%{transform:translateY(-24%) rotate(-14deg)}}@keyframes wob{25%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}}
 @media(prefers-reduced-motion:reduce){.jar .lid,.say{transition:none}}
-/* scribbled arrow on the wall, points at the jars; wiggles three times, then rests */
-.kitchen>.doodle{left:3.6%;top:calc(var(--u)*140);width:calc(var(--u)*124);height:calc(var(--u)*156);pointer-events:none;transform-origin:70% 100%}
-@media(prefers-reduced-motion:no-preference){.doodle{animation:nudge .7s 1.9s ease-in-out 3}@keyframes nudge{30%{transform:translateY(-4%) rotate(4deg)}70%{transform:translateY(1%) rotate(-3deg)}}}
+/* chubby comic arrow under the shelf, points at the jars; hops three times, then rests */
+.kitchen>.hint{left:7.4%;top:calc(var(--u)*138);width:calc(var(--u)*112);height:calc(var(--u)*106);pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.hint{animation:hop .6s 1.9s ease-in-out 3}@keyframes hop{45%{transform:translateY(9%)}}}
