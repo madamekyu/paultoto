@@ -37,11 +37,13 @@ function draw(){
   const g=T.t-P.b;o+=noodle([[P.x,P.b+9],[P.x+30,P.b+Math.max(18,g*.55)],[w/2-34,P.b+g*.5+12],...loop(w/2,P.b+g*.5-8,phone?14:18,1),[w/2+44,P.b+g*.5+10],[T.x-34,T.t-34],[T.x-4,T.t-26],[T.x,T.t-5]],1);
   const I=Y.at(-1);o+=phone?noodle([[T.x,T.b+9],[T.x+20,T.b+34],[w-34,(T.b+I.y)/2],[w-40,I.y-22],[I.r+34,I.y+6],[I.r+6,I.y]],1):noodle([[T.x,T.b+9],[T.x+22,T.b+30],[I.x+22,(T.b+I.t)/2+6],[I.x,I.t-6]],1);
  }else{
-  const rows=[];page.querySelectorAll('.grid .card:not([hidden]) .play').forEach(e=>{if(!e.offsetParent)return;const b=box(e),r=rows.at(-1);r&&Math.abs(r[0].t-b.t)<30?r.push(b):rows.push([b])});
+  page.querySelectorAll('.grid').forEach(grid=>{
+  const rows=[];grid.querySelectorAll('.card:not([hidden]) .play').forEach(e=>{if(!e.offsetParent)return;const b=box(e),r=rows.at(-1);r&&Math.abs(r[0].t-b.t)<30?r.push(b):rows.push([b])});
   const pts=[];rows.forEach((r,i)=>{const even=i%2==0,q=even?r:[...r].reverse();
    q.forEach((b,j)=>{const s=even?1:-1;if(i||j)pts.push([b.x-s*b.w*.4,b.y+(j%2?6:-2)]);pts.push([b.x+s*b.w*.4,b.y+(j%2?-2:6)])});
-   if(rows[i+1]&&(even||1)){const x=even?Math.min(r.at(-1).r+(phone?6:24),w-9):Math.max(r[0].l-(phone?7:24),9),n=rows[i+1];pts.push([x,r[0].y+26],[x+(even?-2:2),(r[0].y+n[0].y)/2],[x,n[0].y-26])}});
+   if(rows[i+1]&&(even||1)){const x=even?Math.min(r.at(-1).r+(phone?6:24),w-9):Math.max(r[0].l-(phone?9:24),7),n=rows[i+1];pts.push([x,r[0].y+26],[x+(even?-2:2),(r[0].y+n[0].y)/2],[x,n[0].y-26])}});
   if(pts.length>1&&rows.flat().length>1)o+=noodle(pts,0);
+  });
  }
  svg.innerHTML=o}
 let id;const later=()=>{cancelAnimationFrame(id);id=requestAnimationFrame(draw)};

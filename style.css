@@ -76,3 +76,12 @@ footer{padding-top:26px!important}
 @media(max-width:759px){#v-home .cream{gap:44px}.cream>.btn{margin-top:-20px}#v-home .new{grid-template-columns:42% minmax(0,1fr)}}
 p{text-wrap:balance}.legal{text-wrap:wrap}
 #v-stories{padding-bottom:64px}
+.note{font-size:14px;line-height:1.35}.note small{font-size:13px}
+#player{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto;color:#fff;overflow:visible}#player::backdrop{background:#0b0b0be0}
+#player>div{display:grid;gap:8px;width:min(92vw,calc((100dvh - 190px)*9/16));justify-items:center;text-align:center}
+#player video{width:100%;aspect-ratio:9/16;background:#0b0b0b;border-radius:16px;display:block}#player .btn{color:var(--ink);justify-self:end}
+#player .ttl{font:400 21px/1.15 PaulTotoHand,Jua,sans-serif}#player .ttl small{font:400 17px/1.3 Jua,sans-serif}#player p:empty{display:none}
+.btn:nth-of-type(3){border-image-source:url(img/box-white-2.svg)}
+@media(max-width:759px){footer .row{gap:8px}footer .btn{padding-inline:12px}}
+.play img[src$="ep14.jpg"]{object-position:50% 50%}.play img[src$="ep15.jpg"]{object-position:50% 4%}
+details{padding-bottom:16px}
