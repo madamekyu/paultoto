@@ -123,10 +123,11 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 .jar{position:absolute;top:calc(var(--u)*-141);width:calc(var(--u)*184);height:calc(var(--u)*252);padding:0;border:0;background:none;color:var(--ink);text-decoration:none;cursor:pointer;transform-origin:48% 98%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .j-youtube{left:2.2%}.j-instagram{left:23.4%}.j-dm{left:59%}.j-toto{left:80.2%}
 .jar img{position:absolute;inset:0;width:100%;height:100%}.jar .lid{inset:auto;left:calc(var(--u)*24);top:calc(var(--u)*1);width:calc(var(--u)*128);height:calc(var(--u)*48);z-index:1;transform-origin:8% 90%;transition:transform .2s cubic-bezier(.3,1.7,.6,1)}
-.jar span{position:absolute;left:0;width:calc(var(--u)*176);bottom:calc(var(--u)*21);display:block;text-align:center;white-space:nowrap}
+.jar span{position:absolute;left:0;width:calc(var(--u)*176);top:calc(var(--u)*75);display:block;text-align:center;white-space:nowrap}
 .jar b,.jar small{display:block;margin:0}.jar b{font:400 max(calc(var(--u)*36),12.5px)/1 Jua,sans-serif;-webkit-text-stroke:.35px}.jar small{font-size:max(calc(var(--u)*26),11px);line-height:1.1}
-.j-toto span{bottom:calc(var(--u)*28)}.j-toto .lid{transform:rotate(-9deg)}.jar.open .lid{transform:translateY(-22%) rotate(-20deg)}.j-toto .now{visibility:hidden}.j-toto.open .now{visibility:visible}.j-toto.open .was{visibility:hidden}.j-toto .now b{font-size:max(calc(var(--u)*33),11.5px)}.j-toto .now small{font-size:max(calc(var(--u)*25),10px)}
+.j-toto .lid{transform:rotate(-9deg)}.jar.open .lid{transform:translateY(-22%) rotate(-20deg)}.j-toto .now{visibility:hidden}.j-toto.open .now{visibility:visible}.j-toto.open .was{visibility:hidden}.j-toto .now b{font-size:max(calc(var(--u)*33),11.5px)}.j-toto .now small{font-size:max(calc(var(--u)*25),10px)}
 @media(hover:hover){.jar:hover .lid{transform:translateY(-14%) rotate(-12deg)}}
 @media(prefers-reduced-motion:no-preference){.jar.open{animation:wob .45s ease-in-out}.jar:not(.j-toto):not(.open) .lid{animation:pop .5s 1s ease-in-out}.j-instagram:not(.open) .lid{animation-delay:1.18s!important}.j-dm:not(.open) .lid{animation-delay:1.36s!important}@keyframes pop{45%{transform:translateY(-24%) rotate(-14deg)}}@keyframes wob{25%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}}
 @media(prefers-reduced-motion:reduce){.jar .lid{transition:none}}
-@media(max-width:350px){.jar:not(.j-toto) span{bottom:calc(var(--u)*25)}.jar b{font-size:12px}.jar small{line-height:1}}
+.j-toto .now small{letter-spacing:-.05em}
+@media(max-width:350px){.jar b{font-size:12px}.jar small{font-size:10px;line-height:1.05}.j-toto .now b{font-size:11px}.j-toto .now small{font-size:8.6px;line-height:1.25}}
