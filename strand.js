@@ -32,8 +32,14 @@ function draw(){
   else o+=noodle([[N.x,N.b-24],[N.x+20,N.b+22],[N.x+130,N.b+30],[C[0].l-46,N.b+4],[C[0].l-34,C[0].y+34],[C[0].l-5,C[0].y+22]],1);
   const [a,b,c]=C,R=Math.min(c.r+26,w-10);
   o+=noodle([[a.r-24,a.y],[(a.r+b.l)/2,a.y+8],[b.l+24,b.y],[b.r-24,b.y],[(b.r+c.l)/2,b.y+8],[c.l+24,c.y],[c.r-24,c.y-8],[R-3,c.y+14],[R,c.b],[R-1,G.t-14],[R-34,G.y+2],[(G.r+R)/2-10,G.y+6],[G.r+6,G.y]],1);
+  const K1=$('.shelf .book');
+  if(K1){const A=box(K1),D=box(page.querySelector('#recipes .shelf-note')),y=A.t-G.b;
+   o+=noodle([[G.l+16,G.y],[G.l-14,G.y+3],...loop((G.l+A.x)/2+6,G.y-4,phone?12:18,-1),[A.x+A.w*.3,G.b+y*.12],[A.x+A.w*.42,G.b+y*.5],[A.x+A.w*.34,A.t-(phone?20:26)],[A.x+A.w*.2,A.t+2]],1);
+   const g=P.t-D.b,Y=P.t-Math.max(50,g*.42),M=(D.x+P.x)/2;o+=noodle([[D.x,D.b+7],[D.x-4,D.b+Math.min(24,g*.2)],[M+40,Y-2],...loop(M,Y-16,phone?14:18,-1),[M-38,Y+2],[P.x+12,P.t-28],[P.x,P.t-5]],1);
+  }else{
   const m=(G.l+P.x)/2;
   o+=noodle([[G.l+16,G.y],[G.l-14,G.y+3],...loop(m+4,G.y-6,phone?13:18,-1),[P.x+8,G.y+20],[P.x,(G.b+P.t)/2+6],[P.x+(P.w*.04),P.t-5]],1);
+  }
   const g=T.t-P.b;o+=noodle([[P.x,P.b+9],[P.x+30,P.b+Math.max(18,g*.55)],[w/2-34,P.b+g*.5+12],...loop(w/2,P.b+g*.5-8,phone?14:18,1),[w/2+44,P.b+g*.5+10],[T.x-34,T.t-34],[T.x-4,T.t-26],[T.x,T.t-5]],1);
   const I=Y.at(-1);o+=phone?noodle([[T.x,T.b+9],[T.x+20,T.b+34],[w-34,(T.b+I.y)/2],[w-40,I.y-22],[I.r+34,I.y+6],[I.r+6,I.y]],1):noodle([[T.x,T.b+9],[T.x+22,T.b+30],[I.x+22,(T.b+I.t)/2+6],[I.x,I.t-6]],1);
  }else{
