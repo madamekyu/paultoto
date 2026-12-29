@@ -19,5 +19,6 @@ button{font:400 21px/1.1 Jua,sans-serif;color:#0b0b0b;background:#fff;border:3.5
 <div id="load"><span>Mom, one moment.<br>엄마, 잠깐만요.</span><b><i id="bar"></i></b></div>
 <div id="fall"></div>
 <script>addEventListener('error',e=>{if(!document.body.classList.contains('ready')){document.body.classList.add('flat');const f=document.getElementById('fall');if(!f.innerHTML)for(let i=0;i<10;i++)f.innerHTML+='<img src="still/'+i+'.jpg" alt="Page '+i+'">'}},true)</script>
+<script>/* the page can pause the book while its film plays */{let hold=0,q;const r=requestAnimationFrame.bind(window);window.requestAnimationFrame=f=>hold?(q=f,0):r(f);addEventListener('message',e=>{if(e.origin!==location.origin)return;if(e.data==='hold')hold=1;if(e.data==='go'&&hold){hold=0;if(q){const f=q;q=0;r(f)}}})}</script>
 <script>addEventListener('keydown',e=>{if(e.key==='Escape'&&parent!==self)parent.postMessage('close-book',location.origin)})</script>
 <script src="book.min.js"></script></body></html>
