@@ -86,4 +86,4 @@ p{text-wrap:balance}.legal{text-wrap:wrap}
 .play img[src$="ep14.jpg"]{object-position:50% 50%}.play img[src$="ep15.jpg"]{object-position:50% 4%}
 details{padding-bottom:16px}
 
-@media(max-width:360px){#paul>div{padding-bottom:28px}}
+@media(max-width:360px){#paul>div,#toto>div{padding-bottom:28px}}
