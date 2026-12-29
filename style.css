@@ -75,3 +75,4 @@ footer{padding-top:26px!important}
 @media(min-width:760px){#v-home .cream{gap:26px 60px;padding-top:44px;padding-bottom:84px}.dog{padding-inline:max(16px,calc((100vw - 700px)/2))}}
 @media(max-width:759px){#v-home .cream{gap:44px}.cream>.btn{margin-top:-20px}#v-home .new{grid-template-columns:42% minmax(0,1fr)}}
 p{text-wrap:balance}.legal{text-wrap:wrap}
+#v-stories{padding-bottom:64px}
