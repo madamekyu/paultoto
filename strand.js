@@ -25,7 +25,7 @@ function draw(){
  const w=page.clientWidth,h=page.offsetHeight,phone=w<760;W=phone?10:12;seed=0;let o='';
  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.setAttribute('width',w);svg.setAttribute('height',h);
  if(!$('#v-home').hidden){
-  const K=box($('.kitchen')),u=K.w/1000,k=(x,y)=>[K.l+x*u,K.t+y*u],N=box($('.new .play')),C=[...page.querySelectorAll('.three .play')].map(box),G=box($('.btn.go')),P=box($('#paul img')),T=box($('#toto img')),Y=[...page.querySelectorAll('footer .btn')].map(box);
+  const K=box($('.kitchen')),u=K.w/1000,k=(x,y)=>[K.l+x*u,K.t+y*u],N=box($('.new .play')),C=[...page.querySelectorAll('.three .play')].map(box),G=box($('.btn.go')),P=box($('#paul img')),T=box($('#toto img')),Y=[...page.querySelectorAll('footer .row .btn')].map(box);
   const z=k(0,560)[1],gap=N.t-z;
   o+=noodle([k(478,305),k(467,278),k(445,279),k(440,309),k(438,346),k(417,360),k(386,364),k(373,393),k(381,443),k(346,490),k(352,540),[K.l+332*u,z+gap*.26],[(K.l+332*u+N.x)/2,z+gap*.44],[N.x+6,z+gap*.6],[N.x,N.t-5]],1,11.5*u);
   if(C[0].t>N.b-20){const g=C[0].t-N.b;o+=noodle([[N.x+46,N.b-24],[N.x+42,N.b+g*.16],[C[0].x+16,N.b+g*.3],[C[0].x+1,N.b+g*.52],[C[0].x,C[0].t-4]],1)}
