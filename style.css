@@ -127,8 +127,11 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 .say{position:absolute;right:.4%;top:calc(var(--u)*138);width:calc(var(--u)*214);height:calc(var(--u)*116);background:url(img/say.svg) 0 0/100% 100%;box-sizing:border-box;padding:calc(var(--u)*13) calc(var(--u)*8) 0 calc(var(--u)*12);text-align:center;white-space:nowrap;opacity:0;visibility:hidden;transform:scale(.6);transform-origin:14% 95%;transition:transform .2s .05s cubic-bezier(.3,1.7,.6,1),opacity .12s .05s;pointer-events:none}
 .j-toto.open+.say{opacity:1;visibility:visible;transform:none}.say b{display:block;font:400 max(calc(var(--u)*34),11px)/1 Jua,sans-serif;-webkit-text-stroke:.35px}.say small{display:block;margin:0;font-size:max(calc(var(--u)*25.5),9px);line-height:1.15;letter-spacing:-.04em}
 @media(hover:hover){.jar:hover .lid{transform:translateY(-14%) rotate(-12deg)}}
-@media(prefers-reduced-motion:no-preference){.jar.open{animation:wob .45s ease-in-out}.jar:not(.j-toto):not(.open) .lid{animation:pop .5s 1s ease-in-out}.j-instagram:not(.open) .lid{animation-delay:1.18s!important}.j-dm:not(.open) .lid{animation-delay:1.36s!important}@keyframes pop{45%{transform:translateY(-24%) rotate(-14deg)}}@keyframes wob{25%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}}
+@media(prefers-reduced-motion:no-preference){.jar.open{animation:wob .45s ease-in-out}@keyframes wob{25%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}85%{transform:rotate(-2deg)}}}
 @media(prefers-reduced-motion:reduce){.jar .lid,.say{transition:none}}
-/* chubby comic arrow under the shelf, points at the jars; hops three times, then rests */
-.kitchen>.hint{left:7.4%;top:calc(var(--u)*138);width:calc(var(--u)*112);height:calc(var(--u)*106);pointer-events:none}
-@media(prefers-reduced-motion:no-preference){.hint{animation:hop .6s 1.9s ease-in-out 3}@keyframes hop{45%{transform:translateY(9%)}}}
+/* small arrow in the dogs' own line, points at the jars */
+.kitchen>.hint{left:8.9%;top:calc(var(--u)*136);width:calc(var(--u)*79.1);height:calc(var(--u)*83.2);pointer-events:none}
+/* on opening, once: the three channel jars wobble and pop their lids one after another, the arrow hops; about 2 seconds, then rest */
+@media(prefers-reduced-motion:no-preference){.hello .hint{animation:hop .6s .9s ease-in-out 3}.hello a.jar:not(.open){animation:hi .95s 1.1s ease-in-out}.hello a.jar:not(.open) .lid{animation:pop .95s 1.1s ease-in-out}
+.hello .j-instagram:not(.open),.hello .j-instagram:not(.open) .lid{animation-delay:1.4s!important}.hello .j-dm:not(.open),.hello .j-dm:not(.open) .lid{animation-delay:1.7s!important}
+@keyframes hop{45%{transform:translateY(9%)}}@keyframes hi{15%{transform:rotate(-6deg)}38%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(1.5deg)}}@keyframes pop{45%{transform:translateY(-30%) rotate(-20deg)}70%{transform:translateY(-18%) rotate(-12deg)}}}
