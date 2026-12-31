@@ -136,3 +136,8 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 .hello .j-instagram:not(.open),.hello .j-instagram:not(.open) .lid{animation-delay:1.4s!important}.hello .j-dm:not(.open),.hello .j-dm:not(.open) .lid{animation-delay:1.7s!important}
 @keyframes hop{45%{transform:translateY(9%)}}@keyframes hi{15%{transform:rotate(-6deg)}38%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(1.5deg)}}@keyframes pop{45%{transform:translateY(-30%) rotate(-20deg)}70%{transform:translateY(-18%) rotate(-12deg)}}}
 .counts{padding:0}.counts summary{display:inline-block;padding:4px 0;margin:0;text-decoration:underline;text-underline-offset:3px}.counts summary::after{content:none}footer .counts summary small{display:inline;margin-left:.5em}.counts p{margin:6px 0 10px}
+/* the kitchen is a room: back wall, side walls, ceiling */
+.hero{overflow:clip}.hero h1{position:relative;z-index:1}
+.kitchen{clip-path:none}.kitchen picture{display:contents}.kitchen .room{position:absolute;max-width:none;left:-160%;top:-82.143%;width:420%}
+@media(max-width:1259px){.kitchen .sides{display:none}}
+@media(max-width:920px){.kitchen{--u:min(.82px,.093vw);width:min(820px,93vw)}}
