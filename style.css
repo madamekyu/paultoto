@@ -139,5 +139,4 @@ small,h1 small,h2 small,h3 small,b small,.aside small,#player .ttl small,#reader
 /* the kitchen is a room: back wall, side walls, ceiling */
 .hero{overflow:clip}.hero h1{position:relative;z-index:1}
 .kitchen{clip-path:none}.kitchen picture{display:contents}.kitchen .room{position:absolute;max-width:none;left:-160%;top:-82.143%;width:420%}
-@media(max-width:1259px){.kitchen .sides{display:none}}
 @media(max-width:920px){.kitchen{--u:min(.82px,.093vw);width:min(820px,93vw)}}
